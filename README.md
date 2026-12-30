@@ -80,7 +80,8 @@ The application follows an AI agent-based workflow.
 ```text
 ai-daily-news-app/
 │
-├── news_agent.py       # Main AI news agent
+├── app.py
+├── news_agent.py# Main AI news agent
 ├── requirements.txt    # Project dependencies
 ├── .gitignore          # Git ignored files
 ├── README.md           # Project documentation
